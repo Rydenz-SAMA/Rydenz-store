@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<title>Rydenz-SAMA Digital Store | Premium Apps & Services</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko APK Premium by Rydenz-sama</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+  <header class="bg-black text-white p-4 text-center text-xl font-bold">
+    Toko APK Premium Rydenz-SAMA
+  </header>  <main class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6"><div class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-bold">Alight Motion Premium</h2>
+  <p class="text-gray-600">Unlock semua fitur editing</p>
+  <p class="font-bold mt-2">Rp 10.000</p>
+  <a href="https://wa.me/6289699947834?text=Halo%20saya%20mau%20order" target="_blank" class="inline-block mt-3 bg-black text-white px-4 py-2 rounded">Beli via WhatsApp</a>
+</div>
+
+<div class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-bold">CapCut Premium</h2>
+  <p class="text-gray-600">Tanpa watermark & efek lengkap</p>
+  <p class="font-bold mt-2">Rp 10.000 / bulan</p>
+  <a href="https://wa.me/6289699947834?text=Halo%20saya%20mau%20order" target="_blank" class="inline-block mt-3 bg-black text-white px-4 py-2 rounded">Beli via WhatsApp</a>
+</div>
+
+<div class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-bold">Canva Pro</h2>
+  <p class="text-gray-600">Akses semua template premium</p>
+  <p class="font-bold mt-2">Rp 20.000</p>
+  <a href="https://wa.me/6289699947834?text=Halo%20saya%20mau%20order" target="_blank" class="inline-block mt-3 bg-black text-white px-4 py-2 rounded">Beli via WhatsApp</a>
+</div>
+
+<div class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-bold">Nokos Indo</h2>
+  <p class="text-gray-600">Nomor kosong Indonesia</p>
+  <p class="font-bold mt-2">Rp 5.000</p>
+  <a href="https://wa.me/6289699947834?text=Halo%20saya%20mau%20order" target="_blank" class="inline-block mt-3 bg-black text-white px-4 py-2 rounded">Beli via WhatsApp</a>
+</div>
+
+<div class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-bold">ChatGPT Premium</h2>
+  <p class="text-gray-600">Akses fitur lengkap AI (Private)</p>
+  <p class="font-bold mt-2">Rp 10.000 / bulan</p>
+  <a href="https://wa.me/6289699947834?text=Halo%20saya%20mau%20order" target="_blank" class="inline-block mt-3 bg-black text-white px-4 py-2 rounded">Beli via WhatsApp</a>
+</div>
+
+<div class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-bold">Wink Premium</h2>
+  <p class="text-gray-600">Fitur eksklusif terbuka</p>
+  <p class="font-bold mt-2">Rp 20.000 / bulan</p>
+  <a href="https://wa.me/6289699947834?text=Halo%20saya%20mau%20order" target="_blank" class="inline-block mt-3 bg-black text-white px-4 py-2 rounded">Beli via WhatsApp</a>
+</div>
+
+<div class="bg-white p-4 rounded-2xl shadow">
+  <h2 class="text-lg font-bold">YouTube Premium</h2>
+  <p class="text-gray-600">Tanpa iklan & download video</p>
+  <p class="font-bold mt-2">Rp 10.000 / bulan</p>
+  <a href="https://wa.me/6289699947834?text=Halo%20saya%20mau%20order" target="_blank" class="inline-block mt-3 bg-black text-white px-4 py-2 rounded">Beli via WhatsApp</a>
+</div>
+
+  </main>  <footer class="text-center p-4 text-gray-500">
+    © 2026 Toko APK Premium Rydenz-SAMA
+  </footer>
+</body>
+</html>
